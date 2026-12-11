@@ -1,12 +1,19 @@
 <!doctype html>
-<html class="has-background-black-bis">
+<html lang="en">
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>Altan 👋</title>
+        <title>Altan</title>
+        <meta
+            name="description"
+            content="Altan, Head of Technology for a non-profit in Auckland Aotearoa. Small web tools I have made."
+        />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Altan 👋" />
-        <meta property="og:description" content="" />
+        <meta property="og:title" content="Altan" />
+        <meta
+            property="og:description"
+            content="Head of Technology for a non-profit in Auckland Aotearoa. Small web tools I have made."
+        />
         <link
             rel="apple-touch-icon"
             sizes="180x180"
@@ -23,6 +30,12 @@
             type="image/png"
             sizes="16x16"
             href="/favicon-16x16.png"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap"
+            rel="stylesheet"
         />
         <link rel="stylesheet" href="styles.css" />
     </head>
@@ -86,227 +99,163 @@
             </symbol>
         </svg>
 
-        <section class="section">
-            <div class="container is-max-desktop">
-                <p class="subtitle is-family-monospace" style="color: #64ed68">
-                    Hi, my name is
-                </p>
-                <h1 class="title has-text-light" style="font-size: 65px">
-                    Altan.
-                </h1>
-                <div class="content has-text-light">
-                    <p class="is-family-monospace">
+        <main class="page">
+            <div class="window">
+                <div class="chrome" aria-hidden="true">
+                    <span class="dot dot-red"></span>
+                    <span class="dot dot-yellow"></span>
+                    <span class="dot dot-green"></span>
+                    <span class="chrome-path">altan@akl: ~/altan.me · zsh</span>
+                </div>
+
+                <div class="body">
+                    <p class="cmd"><span class="prompt">$</span> whoami</p>
+                    <h1>Altan.</h1>
+                    <p class="intro">I tinker with tech, automate everything else, and occasionally build things people use.</p>
+                    <p class="role">
                         Head of Technology for a non-profit in Auckland
                         Aotearoa.
                     </p>
-                    <p class="is-family-monospace pt-4">
-                        Thanks for visiting!
-                        <svg
-                            class="icon-inline"
-                            aria-hidden="true"
-                            focusable="false"
-                        >
-                            <use href="#icon-heart" />
-                        </svg>
+
+                    <p class="cmd open-label">
+                        <span class="prompt">$</span> open my profiles
+                        <span class="dim">--pick one</span>
                     </p>
-                    <button
-                        class="button is-dark mt-4 mb-4"
-                        onclick="
-                            window.open('https://github.com/altan-me', '_blank')
-                        "
-                    >
-                        <span class="icon">
-                            <svg aria-hidden="true" focusable="false">
-                                <use href="#icon-github" />
-                            </svg>
-                        </span>
-                        <span>GitHub</span>
-                    </button>
-                    <button
-                        class="button is-dark mt-4 mb-4"
-                        onclick="
-                            window.open(
-                                'https://nz.linkedin.com/in/altanaksoy',
-                                '_blank',
-                            )
-                        "
-                    >
-                        <span class="icon">
-                            <svg aria-hidden="true" focusable="false">
-                                <use href="#icon-linkedin" />
-                            </svg>
-                        </span>
-                        <span>linkedIn</span>
-                    </button>
-                    <button
-                        class="button is-dark mt-4 mb-4"
-                        onclick="
-                            window.open(
-                                'https://bsky.app/profile/altan.me',
-                                '_blank',
-                            )
-                        "
-                    >
-                        <span class="icon">
-                            <svg aria-hidden="true" focusable="false">
-                                <use href="#icon-bluesky" />
-                            </svg>
-                        </span>
-                        <span>BlueSky</span>
-                    </button>
-                </div>
-            </div>
-        </section>
-        <section class="section pb-3">
-            <div class="container is-max-desktop">
-                <h2
-                    class="subtitle has-text-light is-family-monospace mb-2"
-                    style="font-size: 1.1rem"
-                >
-                    🍪 Some web tools i've made
-                </h2>
-                <div
-                    class="content has-text-light"
-                    style="margin-top: 0; margin-bottom: 0"
-                >
-                    <div class="project">
-                        <button
-                            class="button is-link"
-                            style="min-width: 180px"
-                            onclick="
-                                window.open(
-                                    'https://homeloancalc.altan.me',
-                                    '_blank',
-                                )
-                            "
+                    <nav class="socials" aria-label="Altan on other sites">
+                        <a
+                            href="https://github.com/altan-me"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="Altan on GitHub (opens in a new tab)"
                         >
-                            <span class="icon">
-                                <svg aria-hidden="true" focusable="false">
-                                    <use href="#icon-house" />
-                                </svg>
+                            <span class="icon" aria-hidden="true">
+                                <svg focusable="false"><use href="#icon-github" /></svg>
                             </span>
-                            <span>NZ First Home Buyer Loan Calculator</span>
-                        </button>
-                        <p class="project-description is-family-monospace">
+                            <span>GitHub</span>
+                        </a>
+                        <a
+                            href="https://nz.linkedin.com/in/altanaksoy"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="Altan on LinkedIn (opens in a new tab)"
+                        >
+                            <span class="icon" aria-hidden="true">
+                                <svg focusable="false"><use href="#icon-linkedin" /></svg>
+                            </span>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a
+                            href="https://bsky.app/profile/altan.me"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="Altan on BlueSky (opens in a new tab)"
+                        >
+                            <span class="icon" aria-hidden="true">
+                                <svg focusable="false"><use href="#icon-bluesky" /></svg>
+                            </span>
+                            <span>BlueSky</span>
+                        </a>
+                    </nav>
+
+                    <h2 class="tools-heading">
+                        <span class="sr-only">Web tools I&rsquo;ve made:</span>
+                        <span aria-hidden="true"><span class="prompt">$</span> ls ~/web-tools-i-made</span>
+                    </h2>
+
+                    <a
+                        class="tool"
+                        href="https://homeloancalc.altan.me"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="NZ First Home Buyer Loan Calculator: Maximum-borrowing calculator for first home buyers, with repayments stress-tested at +2.5%. (opens in a new tab)"
+                    >
+                        <span class="tool-name">NZ First Home Buyer Loan Calculator</span>
+                        <span class="go" aria-hidden="true">run ↵</span>
+                        <p>
                             Maximum-borrowing calculator for first home buyers,
                             with repayments stress-tested at +2.5%.
                         </p>
-                    </div>
-                    <div class="project">
-                        <button
-                            class="button is-link"
-                            style="min-width: 180px"
-                            onclick="
-                                window.open('https://crowd.altan.me', '_blank')
-                            "
-                        >
-                            <span class="icon">
-                                <svg aria-hidden="true" focusable="false">
-                                    <use href="#icon-people-group" />
-                                </svg>
-                            </span>
-                            <span>Crowd Estimator</span>
-                        </button>
-                        <p class="project-description is-family-monospace">
+                    </a>
+                    <a
+                        class="tool"
+                        href="https://crowd.altan.me"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="Crowd Estimator: Estimate crowd size from map imagery: draw the area, paint the density, get a count. (opens in a new tab)"
+                    >
+                        <span class="tool-name">Crowd Estimator</span>
+                        <span class="go" aria-hidden="true">run ↵</span>
+                        <p>
                             Estimate crowd size from map imagery: draw the area,
                             paint the density, get a count.
                         </p>
-                    </div>
-                    <div class="project">
-                        <button
-                            class="button is-link"
-                            style="min-width: 180px"
-                            onclick="
-                                window.open(
-                                    'https://zfs-calculator.com',
-                                    '_blank',
-                                )
-                            "
-                        >
-                            <span class="icon">
-                                <svg aria-hidden="true" focusable="false">
-                                    <use href="#icon-hard-drive" />
-                                </svg>
-                            </span>
-                            <span>ZFS Storage Calculator</span>
-                        </button>
-                        <p class="project-description is-family-monospace">
+                    </a>
+                    <a
+                        class="tool"
+                        href="https://zfs-calculator.com"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="ZFS Storage Calculator: Work out usable capacity and fault tolerance for a ZFS pool before you buy disks. (opens in a new tab)"
+                    >
+                        <span class="tool-name">ZFS Storage Calculator</span>
+                        <span class="go" aria-hidden="true">run ↵</span>
+                        <p>
                             Work out usable capacity and fault tolerance for a
                             ZFS pool before you buy disks.
                         </p>
-                    </div>
-                    <div class="project">
-                        <button
-                            class="button is-link"
-                            style="min-width: 180px"
-                            onclick="
-                                window.open(
-                                    'https://github.com/altan-me/ecotricity-fetchusage',
-                                    '_blank',
-                                )
-                            "
-                        >
-                            <span class="icon">
-                                <svg aria-hidden="true" focusable="false">
-                                    <use href="#icon-globe" />
-                                </svg>
-                            </span>
-                            <span>Ecotricity Usage Dashboard</span>
-                        </button>
-                        <p class="project-description is-family-monospace">
+                    </a>
+                    <a
+                        class="tool"
+                        href="https://github.com/altan-me/ecotricity-fetchusage"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="Ecotricity Usage Dashboard: Pulls your power consumption from the Ecotricity (ecotricity.co.nz) portal into SQLite and charts it. (opens in a new tab)"
+                    >
+                        <span class="tool-name">Ecotricity Usage Dashboard</span>
+                        <span class="go" aria-hidden="true">run ↵</span>
+                        <p>
                             Pulls your power consumption from the Ecotricity
                             (ecotricity.co.nz) portal into SQLite and charts it.
                         </p>
-                    </div>
-                    <div class="project">
-                        <button
-                            class="button is-link"
-                            style="min-width: 180px"
-                            onclick="
-                                window.open(
-                                    'https://iswebsitedown.org',
-                                    '_blank',
-                                )
-                            "
-                        >
-                            <span class="icon">
-                                <svg aria-hidden="true" focusable="false">
-                                    <use href="#icon-globe" />
-                                </svg>
-                            </span>
-                            <span>Is Website Down?</span>
-                        </button>
-                        <p class="project-description is-family-monospace">
+                    </a>
+                    <a
+                        class="tool"
+                        href="https://iswebsitedown.org"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="Is Website Down?: Checks whether a site is up from multiple vantage points (yaiid on GitHub). (opens in a new tab)"
+                    >
+                        <span class="tool-name">Is Website Down?</span>
+                        <span class="go" aria-hidden="true">run ↵</span>
+                        <p>
                             Checks whether a site is up from multiple vantage
                             points (yaiid on GitHub).
                         </p>
-                    </div>
-                    <div class="project">
-                        <button
-                            class="button is-link"
-                            style="min-width: 180px"
-                            onclick="
-                                window.open(
-                                    'https://favicon.altan.me',
-                                    '_blank',
-                                )
-                            "
-                        >
-                            <span class="icon">
-                                <svg aria-hidden="true" focusable="false">
-                                    <use href="#icon-icons" />
-                                </svg>
-                            </span>
-                            <span>Favicon Check</span>
-                        </button>
-                        <p class="project-description is-family-monospace">
-                            Checks a site's icon links, Apple touch icons,
-                            manifest icons and /favicon.ico, and shows what's
+                    </a>
+                    <a
+                        class="tool"
+                        href="https://favicon.altan.me"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="Favicon Check: Checks a site's icon links, Apple touch icons, manifest icons and /favicon.ico, and shows what's missing. (opens in a new tab)"
+                    >
+                        <span class="tool-name">Favicon Check</span>
+                        <span class="go" aria-hidden="true">run ↵</span>
+                        <p>
+                            Checks a site&rsquo;s icon links, Apple touch icons,
+                            manifest icons and /favicon.ico, and shows what&rsquo;s
                             missing.
                         </p>
-                    </div>
+                    </a>
+
+                    <p class="foot">
+                        <span class="prompt">$</span> echo &ldquo;Thanks for
+                        visiting!&rdquo;
+                        <svg class="icon-inline" aria-hidden="true" focusable="false"><use href="#icon-heart" /></svg><br />
+                        <span class="result">Thanks for visiting!</span><span class="cursor" aria-hidden="true"></span>
+                    </p>
                 </div>
             </div>
-        </section>
+        </main>
     </body>
 </html>
