@@ -200,18 +200,24 @@ h1 {
 }
 
 .tool {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 6px 18px;
-    align-items: baseline;
     padding: 18px 2px;
     border-top: 1px dashed var(--line-strong);
     color: inherit;
+}
+
+.tool-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 6px 18px;
+}
+
+.tool-name-link {
     text-decoration: none;
 }
 
-.tool:hover .tool-name,
-.tool:focus-visible .tool-name {
+.tool-name-link:hover .tool-name,
+.tool-name-link:focus-visible .tool-name {
     color: var(--accent);
     text-decoration: underline;
     text-underline-offset: 4px;
@@ -222,9 +228,45 @@ h1 {
     font-weight: 700;
 }
 
+.tool-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: auto;
+    flex: none;
+}
+
+/* GitHub source chip: the socials pill, smaller */
+.gh-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    padding: 4px 9px;
+    background: var(--link-bg);
+    border: 1px solid var(--line-hover);
+    border-radius: 6px;
+    color: #b9f5bc;
+    font-size: 0.74rem;
+    line-height: 1.4;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.gh-chip:hover {
+    background: var(--link-hover-bg);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+}
+
+.gh-chip .icon svg {
+    width: 1.05em;
+    height: 1.05em;
+    fill: currentColor;
+    flex: none;
+}
+
 .tool p {
-    grid-column: 1;
-    margin: 0;
+    margin: 6px 0 0;
     max-width: 62ch;
     color: var(--text-dim);
     font-size: 0.86rem;
@@ -234,7 +276,13 @@ h1 {
 .tool .go {
     color: var(--accent);
     font-size: 0.82rem;
+    text-decoration: none;
     white-space: nowrap;
+}
+
+.tool .go:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
 }
 
 /* Footer echo */
@@ -298,15 +346,7 @@ h1 {
         padding: 26px 18px 30px;
     }
 
-    .tool {
-        grid-template-columns: 1fr;
-    }
-
-    .tool p {
-        grid-column: auto;
-    }
-
-    .tool .go {
-        justify-self: start;
+    .tool-actions {
+        margin-left: 0;
     }
 }
